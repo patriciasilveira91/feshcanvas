@@ -1,0 +1,11 @@
+{
+  "name": "fresh-canvas",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Aplicativo web para baixar arquivos MP4 por links diretos.",
+  "scripts": {
+    "test": "node --test",
+    "check": "node --check src/main.js && node --check src/url-utils.js"
+  }
+}
