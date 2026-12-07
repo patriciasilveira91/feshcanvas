@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Fresh Canvas</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main class="app">
+    <header><div class="mark">FC</div><div><h1>Fresh Canvas</h1><p>Video Downloader</p></div></header>
+    <section class="intro"><h2>Vídeos desta página</h2><p>Encontre arquivos de vídeo MP4 disponíveis para download.</p></section>
+    <button id="scan" class="primary">Detectar vídeos</button>
+    <p id="status" class="status" role="status">Abra uma página com vídeo e clique em detectar.</p>
+    <ul id="videos" class="videos"></ul>
+    <footer>Baixe somente vídeos que você tem autorização para salvar. Conteúdos protegidos por DRM e transmissões HLS/DASH não são convertidos.</footer>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>
