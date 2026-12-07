@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Fresh Canvas — Video Downloader",
+  "version": "1.0.0",
+  "description": "Detecte vídeos HTML5 e baixe arquivos MP4 disponíveis na página atual.",
+  "permissions": ["activeTab", "scripting", "downloads", "storage"],
+  "action": {
+    "default_title": "Fresh Canvas Video Downloader",
+    "default_popup": "popup.html"
+  },
+  "background": { "service_worker": "service-worker.js" },
+  "icons": {}
+}
